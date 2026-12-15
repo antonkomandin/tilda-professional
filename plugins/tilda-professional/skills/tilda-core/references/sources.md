@@ -7,6 +7,7 @@
 - Figma: https://help.figma.com/ ; https://developers.figma.com/
 - HTML/CSS/JS: https://developer.mozilla.org/ ; https://caniuse.com/
 - SEO: https://developers.google.com/search ; https://yandex.ru/support/webmaster/ ; https://schema.org/ ; https://validator.schema.org/
+- Структурированные данные: https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data ; https://developers.google.com/search/docs/appearance/structured-data/breadcrumb ; https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript ; https://developers.google.com/search/docs/appearance/structured-data/sd-policies ; https://yandex.ru/support/webmaster/ru/supported-schemas/navigation-links ; https://schema.org/BreadcrumbList
 - Performance: https://web.dev/ ; https://developer.chrome.com/docs/lighthouse/ ; https://pagespeed.web.dev/
 - Accessibility: https://www.w3.org/WAI/standards-guidelines/wcag/ ; https://www.deque.com/axe/
 - Security: https://owasp.org/ ; https://github.com/advisories ; https://nvd.nist.gov/
