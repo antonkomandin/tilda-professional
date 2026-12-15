@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tilda-professional",
+  "version": "0.2.5",
+  "description": "Независимый технический ассистент для дизайнеров Tilda: вёрстка, код, перенос Figma, аудит и персональные регламенты. Автор: Komandin® Anton (komandin.com).",
+  "author": {
+    "name": "Komandin® Anton",
+    "url": "https://komandin.com"
+  },
+  "homepage": "https://komandin.com",
+  "keywords": [
+    "tilda",
+    "zero-block",
+    "vibe-block",
+    "figma",
+    "seo",
+    "web-development",
+    "audit"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/onboarding/SKILL.md",
+      "interface": {
+        "displayName": "Tilda Professional by Komandin®",
+        "shortDescription": "Технический эксперт по Tilda",
+        "longDescription": "Независимый помощник по технической реализации дизайна, модификациям, анимациям, переносу макетов Figma и проверке сайтов Tilda по актуальной документации и авторским критериям. Использует доступные подключения; изменения согласуются по уровню риска. Автор и разработчик исходной методологии: Komandin® Anton · https://komandin.com.",
+        "developerName": "Komandin® Anton",
+        "websiteURL": "https://komandin.com",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Настрой плагин под мою методику работы с Тильдой.",
+          "Проверь сайт по чек-листу Komandin®; пока ничего не изменяй.",
+          "Помоги реализовать дизайн или модификацию на Tilda."
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}

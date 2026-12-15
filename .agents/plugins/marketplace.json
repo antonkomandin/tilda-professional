@@ -1,0 +1,20 @@
+{
+  "name": "komandin",
+  "interface": {
+    "displayName": "Komandin®"
+  },
+  "plugins": [
+    {
+      "name": "tilda-professional",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tilda-professional"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
