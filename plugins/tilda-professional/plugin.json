@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tilda-professional",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Независимый технический ассистент для дизайнеров Tilda: вёрстка, код, перенос Figma, аудит и персональные регламенты. Автор: Komandin® Anton (komandin.com).",
   "author": {
     "name": "Komandin® Anton",
